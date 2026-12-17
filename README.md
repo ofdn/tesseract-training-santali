@@ -98,9 +98,9 @@ Fonts, both under the SIL Open Font License:
 
 Subhashish Panigrahi trained the model. Ramjit Tudu guided the choice of Wikisource books and shared background on earlier Santali OCR work. Prasanta Hembram tested interim models and advised during training.
 
-## Fellowship
+## Halang
 
-Prasanta Hembram takes this model further as a FOSS United fellow in [Halang](https://archivingthepresent.cc/events/halang/), a Ho and Santali text and speech recognition initiative. FOSS United announced the six-month fellowship on 16 December 2026: [Supporting OCR and ASR for Santali and Ho](https://fossunited.org/blog/grants/supporting-ocr-and-asr-for-santali-and-ho).
+Prasanta Hembram continues this work in [Halang](https://archivingthepresent.cc/events/halang/), a community-led text and speech recognition initiative for Ho and Santali with support from FOSS United ([announcement](https://fossunited.org/blog/grants/supporting-ocr-and-asr-for-santali-and-ho)), coordinated by OpenSpeaks and Archiving the Present.
 
 ## Licence
 
