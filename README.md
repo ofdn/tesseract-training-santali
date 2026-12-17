@@ -98,6 +98,10 @@ Fonts, both under the SIL Open Font License:
 
 Subhashish Panigrahi trained the model. Ramjit Tudu guided the choice of Wikisource books and shared background on earlier Santali OCR work. Prasanta Hembram tested interim models and advised during training.
 
+## Fellowship
+
+Prasanta Hembram takes this model further as a FOSS United fellow in [Halang](https://archivingthepresent.cc/events/halang/), a Ho and Santali text and speech recognition initiative. FOSS United announced the six-month fellowship on 16 December 2026: [Supporting OCR and ASR for Santali and Ho](https://fossunited.org/blog/grants/supporting-ocr-and-asr-for-santali-and-ho).
+
 ## Licence
 
 Code: Apache 2.0, the same as Tesseract. Corpus text, scans and line images keep CC BY-SA 4.0. Fonts keep the SIL Open Font License.
